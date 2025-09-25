@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1756941105 source:c:\users\uniavan\documents\calculadora de equações\main.c
+	<stdio.h>
+	<stdlib.h>
+
